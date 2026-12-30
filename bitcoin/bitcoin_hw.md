@@ -2,7 +2,6 @@
 
 ## Bitcoin & Blockchain
 
-* b03902089 資工四 林良翰
 * Using $secp256k1$
 
 ```python

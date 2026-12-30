@@ -2,8 +2,6 @@
 
 ## Trading Strategy for SPY
 
-* b03902089 資工四 林良翰
-
 ## Introduction
 
 * Data Set : https://finance.yahoo.com/quote/SPY/history?p=SPY

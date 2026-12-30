@@ -1,8 +1,6 @@
 # Fintech 2017 Final Project
 ## Trading Strategy for SPY
 
-* b03902089 資工四 林良翰
-
 0. Environment: Mac OS Sierra 10.12.6
 1. Language & Version: Python 3.6.2
 2. Packages:
